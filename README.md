@@ -127,9 +127,7 @@ tests/hu2_credenciales
 
 Automatizaciones relacionadas al cambio de contraseña.
 
-
-
----
+----
 
 ## HU3
 
