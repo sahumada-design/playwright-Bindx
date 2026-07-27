@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test tests/login",
+    "report": "playwright show-report"
+  }
+}
